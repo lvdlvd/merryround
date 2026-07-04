@@ -1,8 +1,9 @@
-# torus — Go translation notes
+# Merry-Go-Round sharding — Go translation notes
 
-This package implements deterministic, per-client server traversal via linear
-walks on a torus.  The Python reference implementation is in `torus.py`.
-This README is a set of notes for the Go translator.
+This package implements Merry-Go-Round sharding: deterministic, per-client
+server traversal via linear walks on a torus.  The Python reference
+implementation is in `torus.py`.  This README is a set of notes for the Go
+translator.
 
 ---
 
